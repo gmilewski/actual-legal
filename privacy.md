@@ -3,7 +3,7 @@
 **Last updated:** December 12, 2026
 
 ## 1. Purpose and Scope
-This Privacy Policy applies to a private, self-hosted instance of Actual Budget operated solely by **[Imię i nazwisko]** for personal financial budgeting. The application is not offered to the public or to any third-party users.
+This Privacy Policy applies to a private, self-hosted instance of Actual Budget operated solely by **[Grzegorz Milewski]** for personal financial budgeting. The application is not offered to the public or to any third-party users.
 
 ## 2. Data Accessed via Enable Banking
 With the owner's explicit bank authorization (PSD2 Account Information Service), the application retrieves read-only account information for the owner's own linked bank accounts, including:
