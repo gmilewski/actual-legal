@@ -21,4 +21,4 @@ No payment initiation or fund transfer functionality is used.
 Data is retained only as long as needed for personal budgeting and can be deleted at any time by the owner directly on the self-hosted server. Bank access consent expires automatically after at most 90 days (or earlier if revoked in the bank or Enable Banking control panel).
 
 ## 5. Contact
-For any privacy-related inquiries: **[twój-email@example.com]**.
+For any privacy-related inquiries: **[gmilewski@gmail.com]**.
